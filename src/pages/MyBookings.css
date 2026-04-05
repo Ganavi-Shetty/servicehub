@@ -1,0 +1,16 @@
+.my-bookings {
+  padding: 20px;
+}
+
+.booking-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.booking-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+}
